@@ -5,7 +5,7 @@
 kotlin = "2.5.0"
 changelog = "2.5.0"
 intelliJPlatform = "2.20.1"
-qodana = "2026.3.2"
+qodana = "2026.3.4"
 kover = "0.9.11"
 lsp4ij = "0.20.1"
 
